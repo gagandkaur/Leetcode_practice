@@ -14,6 +14,7 @@
 | [0856-score-of-parentheses](https://github.com/gagandkaur/Leetcode_practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gagandkaur/Leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/gagandkaur/Leetcode_practice/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gagandkaur/Leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -73,6 +74,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gagandkaur/Leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/gagandkaur/Leetcode_practice/tree/master/0485-max-consecutive-ones) |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gagandkaur/Leetcode_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -91,6 +93,7 @@
 | [0414-third-maximum-number](https://github.com/gagandkaur/Leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gagandkaur/Leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0767-reorganize-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/0767-reorganize-string) |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gagandkaur/Leetcode_practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -98,6 +101,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/gagandkaur/Leetcode_practice/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 ## Linked List
 |  |
 | ------- |
@@ -138,6 +142,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gagandkaur/Leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0767-reorganize-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/gagandkaur/Leetcode_practice/tree/master/0771-jewels-and-stones) |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Two Pointers
@@ -203,5 +208,10 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
