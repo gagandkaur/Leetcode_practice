@@ -67,6 +67,7 @@
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/gagandkaur/Leetcode_practice/tree/master/0066-plus-one) |
 | [0414-third-maximum-number](https://github.com/gagandkaur/Leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gagandkaur/Leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -104,6 +105,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/gagandkaur/Leetcode_practice/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/gagandkaur/Leetcode_practice/tree/master/0202-happy-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
