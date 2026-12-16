@@ -35,6 +35,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gagandkaur/Leetcode_practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/gagandkaur/Leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gagandkaur/Leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -95,6 +96,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/gagandkaur/Leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gagandkaur/Leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gagandkaur/Leetcode_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gagandkaur/Leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sorting
 |  |
 | ------- |
