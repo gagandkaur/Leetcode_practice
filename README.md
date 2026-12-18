@@ -33,6 +33,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gagandkaur/Leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gagandkaur/Leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gagandkaur/Leetcode_practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/gagandkaur/Leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gagandkaur/Leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -91,6 +92,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gagandkaur/Leetcode_practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/gagandkaur/Leetcode_practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gagandkaur/Leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/gagandkaur/Leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
@@ -217,6 +219,7 @@
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gagandkaur/Leetcode_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gagandkaur/Leetcode_practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Simulation
 |  |
 | ------- |
@@ -248,4 +251,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gagandkaur/Leetcode_practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
