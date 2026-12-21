@@ -1,0 +1,69 @@
+
+class Solution {
+public:
+    unordered_set<string> visited;
+
+    bool dfs(string &s1, string &s2, int i, int j, int diff) {
+        string key = to_string(i) + "," +
+                     to_string(j) + "," +
+                     to_string(diff);
+
+        if (visited.count(key)) return false;
+        visited.insert(key);
+
+        if (i == s1.size() && j == s2.size()) {
+            return diff == 0;
+        }
+
+        // Parse a number from s1
+        if (i < s1.size() && isdigit(s1[i])) {
+            int num = 0;
+
+            while (i < s1.size() && isdigit(s1[i])) {
+                num = num * 10 + (s1[i] - '0');
+                i++;
+
+                if (dfs(s1, s2, i, j, diff + num))
+                    return true;
+            }
+            return false;
+        }
+
+        // Parse a number from s2
+        if (j < s2.size() && isdigit(s2[j])) {
+            int num = 0;
+
+            while (j < s2.size() && isdigit(s2[j])) {
+                num = num * 10 + (s2[j] - '0');
+                j++;
+
+                if (dfs(s1, s2, i, j, diff - num))
+                    return true;
+            }
+            return false;
+        }
+
+        // s1 has extra unmatched characters
+        if (diff > 0 && j < s2.size() && isalpha(s2[j])) {
+            return dfs(s1, s2, i, j + 1, diff - 1);
+        }
+
+        // s2 has extra unmatched characters
+        if (diff < 0 && i < s1.size() && isalpha(s1[i])) {
+            return dfs(s1, s2, i + 1, j, diff + 1);
+        }
+
+        // Both current characters must match
+        if (diff == 0 && i < s1.size() && j < s2.size()
+            && s1[i] == s2[j]) {
+            return dfs(s1, s2, i + 1, j + 1, 0);
+        }
+
+        return false;
+    }
+
+    bool possiblyEquals(string s1, string s2) {
+        visited.clear();
+        return dfs(s1, s2, 0, 0, 0);
+    }
+};
