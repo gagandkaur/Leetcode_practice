@@ -143,6 +143,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Heap (Priority Queue)
 |  |
@@ -154,6 +155,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gagandkaur/Leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Hash Table
 |  |
@@ -230,6 +232,7 @@
 ## Tree
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -258,4 +261,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Binary Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 <!---LeetCode Topics End-->
