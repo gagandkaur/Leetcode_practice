@@ -22,6 +22,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gagandkaur/Leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/gagandkaur/Leetcode_practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/gagandkaur/Leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -71,6 +72,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gagandkaur/Leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/gagandkaur/Leetcode_practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Array
@@ -112,6 +114,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gagandkaur/Leetcode_practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gagandkaur/Leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Breadth-First Search
 |  |
@@ -167,6 +170,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -219,6 +223,7 @@
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/0767-reorganize-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
