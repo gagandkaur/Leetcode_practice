@@ -19,6 +19,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gagandkaur/Leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/gagandkaur/Leetcode_practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -32,6 +33,7 @@
 | [0678-valid-parenthesis-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gagandkaur/Leetcode_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gagandkaur/Leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gagandkaur/Leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gagandkaur/Leetcode_practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gagandkaur/Leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -168,6 +170,7 @@
 | [0767-reorganize-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/gagandkaur/Leetcode_practice/tree/master/0771-jewels-and-stones) |
 | [1202-smallest-string-with-swaps](https://github.com/gagandkaur/Leetcode_practice/tree/master/1202-smallest-string-with-swaps) |
+| [2262-total-appeal-of-a-string](https://github.com/gagandkaur/Leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gagandkaur/Leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/gagandkaur/Leetcode_practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gagandkaur/Leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
