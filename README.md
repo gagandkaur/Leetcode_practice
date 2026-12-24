@@ -136,6 +136,7 @@
 | [0171-excel-sheet-column-number](https://github.com/gagandkaur/Leetcode_practice/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/gagandkaur/Leetcode_practice/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/gagandkaur/Leetcode_practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gagandkaur/Leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gagandkaur/Leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/gagandkaur/Leetcode_practice/tree/master/0504-base-7) |
@@ -273,4 +274,8 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/gagandkaur/Leetcode_practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
