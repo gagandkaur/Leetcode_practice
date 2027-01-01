@@ -156,6 +156,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/gagandkaur/Leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/gagandkaur/Leetcode_practice/tree/master/0278-first-bad-version) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gagandkaur/Leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Heap (Priority Queue)
 |  |
@@ -295,4 +296,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gagandkaur/Leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gagandkaur/Leetcode_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
